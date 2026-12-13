@@ -1,15 +1,16 @@
+<div align="center">
 
-## 👋 About Me
+## Hi, I'm Kenys 👋
 
-Hey there! I'm **Kenys** 👋, a self-taught enthusiast with a 🛐*crucifix* in one hand and a 🧭*compass* in the other, navigating this vast ocean of technologies😄.
+**Fundamentals first. AI-assisted in practice.**
 
-- 🌱 Currently learning
-- 🔍 Exploring various technologies
-- 📚 Actively seeking new challenges and opportunities to expand my knowledge.
+</div>
 
-### 🖥️ &nbsp;GitHub Analytics           
+Grounded in computer science fundamentals, software design, systems and the web, I build practical software with AI as a development partner, guided by technical understanding and sound engineering principles.
 
-<a href="https://github.com/kenysdev">
-    <img src="https://kenysdev.vercel.app//api" width="60%" />
-    <img src="https://kenysdev.vercel.app/api/top-langs" width="60%" />
-</a>
+- 🧭 Principles over tools
+- 🤖 AI-assisted development with human judgment
+- 🛠️ Learning through building and open-source contributions
+
+<!-- README-STATS:START -->
+<!-- README-STATS:END -->
