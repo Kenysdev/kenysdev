@@ -28,4 +28,3 @@ jobs:
           title: "🖥️ GitHub Analytics"
           show_stats: contributions, commits, prs, contributed_to
           timezone: America/New_York
-          bar_scale: total
